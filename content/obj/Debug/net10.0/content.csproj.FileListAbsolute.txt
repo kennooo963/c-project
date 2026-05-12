@@ -1,0 +1,15 @@
+/workspaces/c-project/content/bin/Debug/net10.0/content
+/workspaces/c-project/content/bin/Debug/net10.0/content.deps.json
+/workspaces/c-project/content/bin/Debug/net10.0/content.runtimeconfig.json
+/workspaces/c-project/content/bin/Debug/net10.0/content.dll
+/workspaces/c-project/content/bin/Debug/net10.0/content.pdb
+/workspaces/c-project/content/obj/Debug/net10.0/content.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/c-project/content/obj/Debug/net10.0/content.AssemblyInfoInputs.cache
+/workspaces/c-project/content/obj/Debug/net10.0/content.AssemblyInfo.cs
+/workspaces/c-project/content/obj/Debug/net10.0/content.csproj.CoreCompileInputs.cache
+/workspaces/c-project/content/obj/Debug/net10.0/content.sourcelink.json
+/workspaces/c-project/content/obj/Debug/net10.0/content.dll
+/workspaces/c-project/content/obj/Debug/net10.0/refint/content.dll
+/workspaces/c-project/content/obj/Debug/net10.0/content.pdb
+/workspaces/c-project/content/obj/Debug/net10.0/content.genruntimeconfig.cache
+/workspaces/c-project/content/obj/Debug/net10.0/ref/content.dll
