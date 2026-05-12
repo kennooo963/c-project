@@ -18,6 +18,10 @@ namespace content
          {
          return "espresso selected";
          }
+         else if (choice == 3)
+            {
+         return "americano selected";       
+            }
          else
             {
                 return"invalid";
